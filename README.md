@@ -73,3 +73,8 @@ The two service columns route to emirate-level guides, not three separate local 
 - [YouTube — service education](https://www.youtube.com/@marabalmadenh)
 
 هذا المستودع دليل معلوماتي؛ لا يكرر صفحات الخدمة الأصلية، ولا يقدم ضمانًا للفهرسة أو ترتيب نتائج البحث. / This repository supplements the original service documentation and makes no search ranking or indexing guarantee.
+
+
+## دليل المناطق التفصيلي / Detailed area directory
+
+للمقارنة بين مناطق العين ومدينة خليفة ومصفح واختيار الدليل حسب نوع العقار، راجع [دليل المناطق ومصفوفة اختيار الخدمة / Area and property selection directory](AREA-DIRECTORY.md).
