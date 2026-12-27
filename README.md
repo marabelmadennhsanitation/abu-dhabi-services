@@ -78,3 +78,13 @@ The two service columns route to emirate-level guides, not three separate local 
 ## دليل المناطق التفصيلي / Detailed area directory
 
 للمقارنة بين مناطق العين ومدينة خليفة ومصفح واختيار الدليل حسب نوع العقار، راجع [دليل المناطق ومصفوفة اختيار الخدمة / Area and property selection directory](AREA-DIRECTORY.md).
+
+## منشورات تعليمية مرتبطة بخدمات أبوظبي / Related educational social posts
+
+الروابط التالية منشورات مباشرة من حساب مأرب المدينة الرسمي على Reddit (u/maribsanitation1). هي أدلة توعوية تشمل الإمارات السبع، وكل منها يشير صراحةً إلى صفحة خدمة أبوظبي المعنية. ليست توثيقاً ميدانياً حصرياً لأبوظبي.
+
+- **معالجة روائح المجاري / Sewer odour assessment:** [Reddit — معالجة روائح المجاري في الإمارات السبع: لماذا تعود الرائحة رغم التنظيف؟](https://www.reddit.com/r/u_maribsanitation1/comments/1yudnn9/معالجة_روائح_المجاري_في_الإمارات_السبع_لماذا_تعود/) — ملاحظات عن السيفون والرواسب والتهوية.
+- **تسليك المجاري / Drain unblocking:** [Reddit — تسليك المجاري في الإمارات السبع: كيف تعرف سبب الانسداد ومتى تحتاج إلى فحص أو شفط البيارة؟](https://www.reddit.com/r/u_maribsanitation1/comments/1yude6d/تسليك_المجاري_في_الإمارات_السبع_كيف_تعرف_سبب/) — تمييز الانسداد المتكرر عن امتلاء خزان الصرف الخاص.
+- **تنظيف البالوعات / Drain cleaning:** [Reddit — تنظيف البالوعات في الإمارات السبع: كيف تتجنب الانسداد قبل أن يتحول إلى طفح؟](https://www.reddit.com/r/u_maribsanitation1/comments/1yudkmz/تنظيف_البالوعات_في_الإمارات_السبع_كيف_تتجنب/) — ملاحظات للصيانة الوقائية وتراكم الرواسب.
+
+These official educational posts explicitly reference Abu Dhabi service pages but cover all seven emirates; they are not evidence of field-work locations.
