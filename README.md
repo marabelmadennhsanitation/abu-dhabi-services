@@ -98,3 +98,5 @@ These official educational posts explicitly reference Abu Dhabi service pages bu
 - [Reddit — أبوظبي: الوقاية أثناء البناء وفحص المباني القائمة](https://www.reddit.com/user/maribsanitation1/comments/1yuk2lh/)
 - [TikTok — تسليك المجاري في أبوظبي](https://www.tiktok.com/@marab_elmadennh_ph/video/7724803996908555528)
 - [X — فحص النمل الأبيض في أبوظبي](https://x.com/i/status/2138220932992733228)
+
+- [LinkedIn — معالجة روائح المجاري في أبوظبي وعجمان لمديري العقارات](https://www.linkedin.com/feed/update/urn:li:share:7542900159865647104)
