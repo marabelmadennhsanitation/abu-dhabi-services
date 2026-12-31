@@ -88,3 +88,13 @@ The two service columns route to emirate-level guides, not three separate local 
 - **تنظيف البالوعات / Drain cleaning:** [Reddit — تنظيف البالوعات في الإمارات السبع: كيف تتجنب الانسداد قبل أن يتحول إلى طفح؟](https://www.reddit.com/r/u_maribsanitation1/comments/1yudkmz/تنظيف_البالوعات_في_الإمارات_السبع_كيف_تتجنب/) — ملاحظات للصيانة الوقائية وتراكم الرواسب.
 
 These official educational posts explicitly reference Abu Dhabi service pages but cover all seven emirates; they are not evidence of field-work locations.
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [Reddit — أبوظبي: تشخيص الخطوط المشتركة](https://www.reddit.com/user/maribsanitation1/comments/1yvqfl8/)
+- [Reddit — أبوظبي: الوقاية أثناء البناء وفحص المباني القائمة](https://www.reddit.com/user/maribsanitation1/comments/1yuk2lh/)
+- [TikTok — تسليك المجاري في أبوظبي](https://www.tiktok.com/@marab_elmadennh_ph/video/7724803996908555528)
+- [X — فحص النمل الأبيض في أبوظبي](https://x.com/i/status/2138220932992733228)
